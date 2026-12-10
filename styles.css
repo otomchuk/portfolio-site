@@ -211,6 +211,16 @@ p,li,dd{text-wrap:pretty}
 .row .co a{color:inherit;text-decoration:none;border-bottom:1px solid transparent;transition:color var(--t-color) var(--ease),border-color var(--t-color) var(--ease)}
 .row .co a:hover{color:var(--ink);border-color:var(--border)}
 
+/* ---- about: writing ---- */
+.writing{padding:48px 0 56px;border-top:1px solid var(--border)}
+.writing h2{margin-bottom:8px;font-family:var(--display);font-weight:600;font-size:14px;line-height:20px;color:var(--muted)}
+.writing-link{display:grid;grid-template-columns:minmax(0,1fr) 100px 100px;gap:24px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--border);text-decoration:none}
+.writing-title{font-size:16px;line-height:24px;font-weight:600;transition:color var(--t-color) var(--ease)}
+.writing-date,.writing-source{font-family:var(--mono);font-size:13px;line-height:20px;color:var(--muted)}
+.writing-source{text-align:right}
+.writing-link:hover .writing-title{color:var(--accent)}
+.writing-link:focus-visible{outline-offset:4px}
+
 /* ---- reflection ---- */
 .reflect{padding:40px 0 48px;border-top:1px solid var(--border)}
 .reflect h2{margin-bottom:16px}
@@ -251,6 +261,9 @@ footer{border-top:1px solid var(--border);margin-top:32px}
   .p-grid{grid-template-columns:1fr;gap:24px}
   .row{grid-template-columns:1fr;gap:4px}
   .row .co{text-align:left}
+  .writing-link{grid-template-columns:minmax(0,1fr) auto;gap:4px 12px}
+  .writing-title{grid-column:1 / -1}
+  .writing-source{text-align:left}
   .band{padding:32px 24px 40px}
 }
 @media (max-width:560px){
